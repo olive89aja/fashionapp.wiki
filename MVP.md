@@ -1,4 +1,4 @@
-**MVP:
+# MVP:
 
 Users post public photos of clothes they have/want so they can be saved and used to make outfits.
 
