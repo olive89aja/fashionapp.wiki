@@ -1,3 +1,9 @@
+**MVP:
+
+Users post public photos of clothes they have/want so they can be saved and used to make outfits.
+
+
+
 **WHO IS IT FOR:**
 PEOPLE (MOSTLY WOMEN) WHO NEED HELP VISUALIZING CLOTHES TO PUT TOGETHER OUTITS. GOOD FOR MAKEOVERS AND REINVENTING SELF.
 
